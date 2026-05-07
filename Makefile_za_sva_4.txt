@@ -1,0 +1,49 @@
+all:
+	gcc -o brojac brojac.c
+
+run: all
+	./brojac brojevi.txt
+
+clean:
+	rm -f brojac brojevi.txt
+
+
+
+-----------------------------------------------------------------------
+
+
+
+all:
+	gcc -o prekidaci prekidaci.c
+
+run: all
+	./prekidaci rezultat.txt
+
+clean:
+	rm -f prekidaci rezultat.txt
+
+------------------------------------------------------------------------
+
+
+all:
+	gcc -o svetlo svetlo.c
+
+run: all
+	./svetlo 3
+
+clean:
+	rm -f svetlo izvestaj.txt
+
+
+---------------------------------------------------------------------
+
+all:
+	gcc -o logger logger.c
+
+run: all
+	./logger log.txt
+
+clean:
+	rm -f logger log.txt
+
+-------------------------------------------------------------------

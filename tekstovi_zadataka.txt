@@ -1,0 +1,48 @@
+Zadatak: logger.c
+Napisati C program logger.c koji se kompajlira i pokreće pomoću make run komande, a koji radi sledeće:
+Zahtev 1 — Argument pri pozivu:
+Program prima ime log fajla kao argument komandne linije (npr. ./logger dnevnik.txt). Ukoliko argument nije prosleđen, ispisati poruku o grešci i prekinuti izvršavanje.
+Zahtev 2 — Unos stringa od korisnika:
+Program pita korisnika da unese kratku poruku (do 63 karaktera). Poruku pročitati sa standardnog ulaza.
+Zahtev 3 — Čitanje prekidača i paljenje LED:
+Pročitati stanje prekidača iz /dev/switch i ispisati ga na ekran. Zatim upaliti LED diode prema pročitanom stanju (ista binarna vrednost upisati u /dev/led).
+Zahtev 4 — Čekanje na taster BTN0:
+U petlji čitati /dev/button sve dok BTN0 nije pritisnut. Kada se pritisak detektuje, ispisati potvrdu i nastaviti.
+Zahtev 5 — Rad sa fajlom:
+Upisati poruku i stanje prekidača u log fajl (append mod). Potom otvoriti taj isti fajl za čitanje i ispisati ceo sadržaj na ekran karakter po karakter.
+
+
+
+Zadatak svetlo.c
+Napisati C program svetlo.c koji se poziva sa jednim argumentom — brojem treptaja (npr. ./svetlo 3).
+Zahtev 1 — Argument pri pozivu:
+Program prima broj treptaja kao argument. Ako argument nije prosleđen ili je broj ≤ 0, ispisati grešku i izaći.
+Zahtev 2 — Unos karaktera od korisnika:
+Program pita korisnika da unese jedan karakter: b (brzo) ili s (sporo). Na osnovu tog izbora odrediti dužinu pauze između treptaja (brzo = 200ms, sporo = 800ms).
+Zahtev 3 — Treptanje LED:
+N puta (N = prosleđeni argument) upaliti sve 4 LED (0xF), sačekati pauzu, pa ugasiti (0x0) i opet sačekati pauzu.
+Zahtev 4 — Zapis u fajl:
+Po završetku treptanja, otvoriti fajl izvestaj.txt za upis i upisati koliko puta su LED treptale i koji je režim bio izabran.
+Zahtev 5 — Čitanje fajla i ispis:
+Odmah pročitati i ispisati sadržaj izvestaj.txt na ekran.
+
+
+
+Zadatak prekidaci.c
+Napisati C program prekidaci.c koji radi sledeće:
+Zahtev 1 — Argument pri pozivu:
+Program prima ime izlaznog fajla kao argument (npr. ./prekidaci rezultat.txt). Ako argument nedostaje, ispisati grešku i izaći.
+Zahtev 2 — Čitanje prekidača:
+Pročitati stanje prekidača iz /dev/switch i ispisati ga na ekran.
+Zahtev 3 — Paljenje LED:
+Upisati pročitano stanje prekidača direktno u /dev/led.
+Zahtev 4 — Unos stringa:
+Pitati korisnika da unese komentar (do 63 karaktera).
+Zahtev 5 — Upis i ispis fajla:
+Upisati stanje prekidača i komentar u fajl, pa odmah pročitati i ispisati sadržaj fajla na ekran.
+
+
+
+
+📋 Zadatak — brojac.c
+Program prima ime fajla kao argument. Pita korisnika do kog broja da broji, upisuje brojeve u fajl, pa čita i ispisuje sadržaj.
